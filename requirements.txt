@@ -1,0 +1,8 @@
+python-dotenv==1.0.1
+beautifulsoup4==4.12.3
+openai==1.51.2
+google-generativeai==0.8.3
+pydub==0.25.1
+elevenlabs==1.7.0
+requests==2.32.3
+tqdm==4.66.5

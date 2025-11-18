@@ -1,0 +1,22 @@
+# Virtual environment
+.venv/
+env/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# Output and audio
+out/
+examples/*.wav
+examples/*.mp3
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
