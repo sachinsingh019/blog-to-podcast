@@ -74,11 +74,6 @@ We included:
 
 ---
 
-## 📝 Resume line
-> Built an AI system that transforms written content into natural podcast dialogues using LLMs and generative speech synthesis.
-
----
-
 ## 🧱 Project layout
 ```
 podcast_gen/
